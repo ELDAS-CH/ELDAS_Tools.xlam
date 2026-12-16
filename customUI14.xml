@@ -1,0 +1,67 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabELDAS" label="ELDAS">
+
+        <!-- GRUPPE 1: FORMAT -->
+        <group id="grpFormat" label="Format">
+          <button id="btnELDAS" label="ELDAS" size="large"
+                  image="iconELDAS_32px" onAction="Ribbon_ELDAS"/>
+          <button id="btnETIM" label="ETIM" size="large"
+                  image="iconETIM_32px" onAction="Ribbon_ETIM"/>
+          <button id="btnRepairFormat" label="Repair Format" size="large"
+                  image="iconRepairFormatSt_32px" onAction="Ribbon_RepairFormat"/>
+        </group>
+
+        <!-- GRUPPE 2: TOOLS -->
+        <group id="grpTools" label="Tools">
+          <button id="btnP4ESearch" label="P4E Search Query" size="large"
+                  image="iconP4E_32px" onAction="Ribbon_P4ESearchQuery"/>
+          <button id="btnSemicolon" label="Semicolon separated Line" size="large"
+                  image="iconSemiSep_32px" onAction="Ribbon_SemicolonLine"/>
+          <button id="btnFindENumbers" label="Find ELDAS® Numbers" size="large"
+                  image="iconENo_32px" onAction="Ribbon_FindELDASNumbers"/>
+          <button id="btnReferences" label="EDA2 References" size="large"
+                  image="iconReferences_32px" onAction="Ribbon_ReferencesImport"/>
+          <button id="btnTranslation" label="Freetext Translation" size="large"
+                  image="iconFreeTrans_32px" onAction="Ribbon_FreetextTranslation"/>
+          <button id="btnTextFormat" label="Text Gen Format" size="large"
+                  image="iconTextGenFormat_32px" onAction="Ribbon_TextGenFormat"/>
+          <button id="btnCopyFiles" label="Copy Files" size="large"
+                  image="iconCopyFiles_32px" onAction="Ribbon_CopyFiles"/>
+          <button id="btnMoveFiles" label="Move Files" size="large"
+                  image="iconMoveFiles_32px" onAction="Ribbon_MoveFiles"/>
+        </group>
+
+        <!-- LOGISTICS -->
+        <group id="grpLogistics" label="Logistics">
+          <button id="btnLogisticsSplit"
+                  label="Split Packaging"
+                  size="large"
+                  image="iconLogisticsSplitting_32px"
+                  screentip="Verpackungsdaten aufteilen"
+                  supertip="Verpackungsvarianten nach Menge sortiert in einzelne Spalten aufteilen."
+                  onAction="Ribbon_LogisticsSplit"/>
+          <button id="btnLogisticsMerge"
+                  label="Merge Packaging"
+                  size="large"
+                  image="iconLogisticsMerging_32px"
+                  screentip="Verpackungsdaten zusammenfuehren"
+                  supertip="Bearbeitete Verpackungsvarianten als Semikolonlisten nach AP bis AS zurueckschreiben."
+                  onAction="Ribbon_LogisticsMerge"/>
+        </group>
+
+        <!-- GRUPPE 3: QSTOOL -->
+        <group id="grpQSTool" label="QSTool">
+          <button id="btnSaveComments" label="Save Comments" size="large"
+                  image="iconSaveComments_32px" onAction="Ribbon_SaveComments"/>
+          <button id="btnLoadComments" label="Load Comments" size="large"
+                  image="iconLoadComments_32px" onAction="Ribbon_LoadComments"/>
+          <button id="btnSendNinox" label="Send to Ninox" size="large"
+                  image="iconSendToNinox_32px" onAction="Ribbon_SendToNinox"/>
+        </group>
+
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
