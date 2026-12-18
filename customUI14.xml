@@ -27,6 +27,13 @@
                   image="iconFreeTrans_32px" onAction="Ribbon_FreetextTranslation"/>
           <button id="btnTextFormat" label="Text Gen Format" size="large"
                   image="iconTextGenFormat_32px" onAction="Ribbon_TextGenFormat"/>
+          <button id="btnPricePrecision"
+                  label="Price Precision"
+                  size="large"
+                  image="iconPricePrecision_32px"
+                  screentip="Preise für den PIM-Import aufbereiten"
+                  supertip="Preis_Betrag in AJ auf vier Nachkommastellen runden und als feste Textwerte speichern. Vorhandene Preisformeln werden durch ihre Ergebnisse ersetzt."
+                  onAction="Ribbon_PricePrecision"/>
           <button id="btnCopyFiles" label="Copy Files" size="large"
                   image="iconCopyFiles_32px" onAction="Ribbon_CopyFiles"/>
           <button id="btnMoveFiles" label="Move Files" size="large"
